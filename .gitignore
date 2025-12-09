@@ -1,0 +1,15 @@
+# Ignore credentials and environment files
+.env
+sp-credentials.txt
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+*.egg-info/
+dist/
+build/
